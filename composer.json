@@ -1,6 +1,6 @@
 {
   "name": "crawlora/reddit",
-  "description": "Crawlora Reddit API client with 39 endpoints for search, post and comment details, subreddit feeds, user history, domain listings, trends, and leads",
+  "description": "PHP client for Crawlora's hosted Reddit API. Access search, post and comment details, subreddit feeds, user history, domain listings, trends, and leads.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -42,6 +42,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=reddit-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-reddit",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=reddit-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-reddit/blob/main/php/README.md"
   }
 }
